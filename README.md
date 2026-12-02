@@ -1,5 +1,5 @@
 ![banner](banner_aoc.png) <br />
-My solutions for **Advent of Code**, solved in **C++11**.
+My solutions for **Advent of Code**, solved in **C++**.
 <br>The challenge descriptions and inputs can be found at [Advent of Code](https://adventofcode.com/).
 <table>
   <thead>
@@ -21,7 +21,7 @@ My solutions for **Advent of Code**, solved in **C++11**.
   </thead>
   <tbody>
     <tr><td>Day 1</td><td>✔️</td><td>✔️</td><td>✔️</td><td>✔️</td><td>✔️</td><td>✔️</td></tr>
-    <tr><td>Day 2</td><td>✔️</td><td>✔️</td><td>✔️</td><td>✔️</td><td></td><td></td></tr>
+    <tr><td>Day 2</td><td>✔️</td><td>✔️</td><td>✔️</td><td>✔️</td><td>✔️</td><td></td></tr>
     <tr><td>Day 3</td><td>✔️</td><td>✔️</td><td>✔️</td><td>✔️</td><td></td><td></td></tr>
     <tr><td>Day 4</td><td>✔️</td><td>✔️</td><td>✔️</td><td>✔️</td><td></td><td></td></tr>
     <tr><td>Day 5</td><td>✔️</td><td>✔️</td><td>✔️</td><td>✔️</td><td></td><td></td></tr>
