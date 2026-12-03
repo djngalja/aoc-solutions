@@ -1,5 +1,5 @@
 ![banner](banner_aoc.png) <br />
-My solutions for **Advent of Code**, solved in **C++**.
+My solutions for **Advent of Code**, solved in **C++**. All code was written by me without the use of LLMs or AI assistants.
 <br>The challenge descriptions and inputs can be found at [Advent of Code](https://adventofcode.com/).
 <table>
   <thead>
@@ -22,7 +22,7 @@ My solutions for **Advent of Code**, solved in **C++**.
   <tbody>
     <tr><td>Day 1</td><td>✔️</td><td>✔️</td><td>✔️</td><td>✔️</td><td>✔️</td><td>✔️</td></tr>
     <tr><td>Day 2</td><td>✔️</td><td>✔️</td><td>✔️</td><td>✔️</td><td>✔️</td><td>✔️</td></tr>
-    <tr><td>Day 3</td><td>✔️</td><td>✔️</td><td>✔️</td><td>✔️</td><td></td><td></td></tr>
+    <tr><td>Day 3</td><td>✔️</td><td>✔️</td><td>✔️</td><td>✔️</td><td>✔️</td><td></td></tr>
     <tr><td>Day 4</td><td>✔️</td><td>✔️</td><td>✔️</td><td>✔️</td><td></td><td></td></tr>
     <tr><td>Day 5</td><td>✔️</td><td>✔️</td><td>✔️</td><td>✔️</td><td></td><td></td></tr>
     <tr><td>Day 6</td><td>✔️</td><td>✔️</td><td>✔️</td><td>✔️</td><td></td><td></td></tr>
@@ -47,3 +47,6 @@ My solutions for **Advent of Code**, solved in **C++**.
     <tr><td>Day 25</td><td>✔️</td><td></td><td colspan="4"></td></tr>
   </tbody>
 </table>
+
+__Disclaimer__<br />
+The contents of this repository may NOT be used for the purpose of training or operating AI.
