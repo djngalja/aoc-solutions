@@ -16,7 +16,6 @@ struct Buttons {
 
 void get_input(const std::string&, Buttons&);
 std::unordered_set<int> apply_operations(const std::unordered_set<int>&, const Buttons&);
-bool num_too_long(int);
 
 
 int main() {
@@ -73,11 +72,11 @@ std::unordered_set<int> apply_operations(const std::unordered_set<int>& nums, co
     for (int num : nums) {
         for (int add : buttons.add) { 
             int new_num = num * 10 + add;
-            if (!num_too_long(new_num)) { results.insert(new_num); }
+            if (new_num < 10000) { results.insert(new_num); }
         }
         for (int mult : buttons.mult) { 
             int new_num = num * mult;
-            if (!num_too_long(new_num)) { results.insert(new_num); } 
+            if (new_num < 10000) { results.insert(new_num); } 
         }
         for (int div : buttons.div) { results.insert(num / div); }
         if (buttons.bksp) { results.insert(num / 10); }
@@ -92,7 +91,7 @@ std::unordered_set<int> apply_operations(const std::unordered_set<int>& nums, co
             for (int i = digits.size() - 1; i >= 0; --i) {
                 res = res * 10 + digits[i];
             }
-            if (!num_too_long(res)) { results.insert(res); }
+            if (res < 10000) { results.insert(res); }
         }
         for (const auto& replace : buttons.replace) {
             std::string str = std::to_string(num);
@@ -105,15 +104,4 @@ std::unordered_set<int> apply_operations(const std::unordered_set<int>& nums, co
         }
     }
     return results;
-}
-
-bool num_too_long(int num) {
-    if (num == 0) { return false; }
-    int len{};
-    while (num > 0) {
-        ++len;
-        num /= 10;
-    }
-    if (len > 4) { return true; }
-    return false;
 }
