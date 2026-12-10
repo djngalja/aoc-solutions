@@ -67,7 +67,7 @@ int main() {
 }
 
 
-int dfs(const matrix& grid, const Pos& start, const Pos& end) {
+int bfs(const matrix& grid, const Pos& start, const Pos& end) {
     const int SZX = grid.size();
     const int SZY = grid[0].size();
     const std::vector<Pos> dirs = { {1, 0}, {0, 1}, {-1, 0}, {0, -1} };
